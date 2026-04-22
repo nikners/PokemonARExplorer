@@ -9,6 +9,8 @@
 .utmp/
 *.log
 *.apk
+Packages/*.tgz
+Packages/com.ptc.vuforia.engine-11.4.4.tgz
 *_BackUpThisFolder_ButDontShipItWithYourGame/
 *_BurstDebugInformation_DoNotShip/
 ProjectSettings/SceneTemplate/*.txt
