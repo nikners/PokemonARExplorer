@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90219dad0a9bbca40aa2861d96bc3bcc, type: 3}
+  m_Name: SnorlaxData
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonData
+  pokemonName: Snorlax
+  originsInfo: "Snorlax is a huge, bipedal Pok\xE9mon that spends most of its day
+    sleeping and eating. It requires over 800 pounds of food per day and will not
+    wake up until it's finished eating. Snorlax is known for blocking paths while
+    sleeping, requiring a Pok\xE9 Flute to wake it up."
+  typesInfo: 'Type: Normal
+
+    Weaknesses: Fighting (2x)
+
+    Resistances: None
+
+    Immunities:
+    Ghost'
+  quizQuestions:
+  - question: What type is Snorlax weak to?
+    options:
+    - Fighting
+    - Water
+    - Psychic
+    - Dark
+    correctAnswerIndex: 0
+  - question: What is Snorlax's signature ability?
+    options:
+    - Immunity
+    - Thick Fat
+    - Gluttony
+    - Pickup
+    correctAnswerIndex: 1
+  - question: How much food does Snorlax eat daily?
+    options:
+    - Over 800 pounds
+    - About 100 pounds
+    - Exactly 500 pounds
+    - Less than 50 pounds
+    correctAnswerIndex: 0
+  baseHP: 100
+  attackPower: 20
+  defense: 10
+  knockbackDistance: 0.5
+  knockbackDuration: 0.3
+  returnDuration: 0.2
+  move1: Body Slam
+  move2: Hyper Beam
+  move3: Crunch
+  move4: Rest
+  move1Damage: 25
+  move2Damage: 40
+  move3Damage: 30
+  move4Damage: 0
+  move1Type: Normal
+  move2Type: Normal
+  move3Type: Dark
+  move4Type: Status
+  speed: 50
+  pokemonType: Normal

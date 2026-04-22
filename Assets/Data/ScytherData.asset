@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90219dad0a9bbca40aa2861d96bc3bcc, type: 3}
+  m_Name: ScytherData
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonData
+  pokemonName: Scyther
+  originsInfo: "Scyther is a Pok\xE9mon that resembles a green mantis with sharp,
+    red scythes for arms. It can move at high speed and is known for its incredible
+    slicing attacks that can cut through thick logs. In the wild, Scyther are very
+    territorial and protective of their nests."
+  typesInfo: 'Type: Bug/Flying
+
+    Weaknesses: Rock (4x), Electric, Ice, Fire, Flying
+
+    Resistances:
+    Grass, Fighting, Ground, Bug
+
+    Immunities: Ground'
+  quizQuestions:
+  - question: What is Scyther's 4x weakness?
+    options:
+    - Rock
+    - Electric
+    - Fire
+    - Water
+    correctAnswerIndex: 0
+  - question: What type combination is Scyther?
+    options:
+    - Bug/Flying
+    - Bug/Fighting
+    - Flying/Steel
+    - Grass/Flying
+    correctAnswerIndex: 0
+  - question: Which move is Scyther known for?
+    options:
+    - Fury Cutter
+    - Water Gun
+    - Flamethrower
+    - Thunderbolt
+    correctAnswerIndex: 0
+  baseHP: 100
+  attackPower: 20
+  defense: 10
+  knockbackDistance: 0.5
+  knockbackDuration: 0.3
+  returnDuration: 0.2
+  move1: Tackle
+  move2: Quick Attack
+  move3: Power Move
+  move4: Slash
+  move1Damage: 15
+  move2Damage: 20
+  move3Damage: 30
+  move4Damage: 25
+  move1Type: Normal
+  move2Type: Normal
+  move3Type: Normal
+  move4Type: Normal
+  speed: 50
+  pokemonType: Normal

@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: 9cfdf9124f6856a42a6e40fc1ebc5055
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - scanningPanel: {instanceID: 0}
+  - buttonsPanel: {instanceID: 0}
+  - originsPanel: {instanceID: 0}
+  - typesPanel: {instanceID: 0}
+  - quizPanel: {instanceID: 0}
+  - pokemonNameText: {instanceID: 0}
+  - originsTitleText: {instanceID: 0}
+  - originsContentText: {instanceID: 0}
+  - typesTitleText: {instanceID: 0}
+  - typesContentText: {instanceID: 0}
+  - quizQuestionText: {instanceID: 0}
+  - quizProgressText: {instanceID: 0}
+  - quizResultText: {instanceID: 0}
+  - quizNextButton: {instanceID: 0}
+  - scytherData: {fileID: 11400000, guid: 24a36e159964a0d408c43b103d3a95cf, type: 2}
+  - snorlaxData: {fileID: 11400000, guid: af902841e0ed0d947b5a48c441144e13, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

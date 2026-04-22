@@ -1,0 +1,14 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/External/
+/.vscode/
+.utmp/
+*.log
+*.apk
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+ProjectSettings/SceneTemplate/*.txt

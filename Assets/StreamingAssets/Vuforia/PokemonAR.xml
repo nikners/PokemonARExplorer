@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="mewtwoAR" size="1.000000 1.392000" />
+    <ImageTarget name="snorlaxar" size="1.000000 1.396648" />
+    <ImageTarget name="scytherar" size="1.000000 1.400810" />
+  </Tracking>
+</QCARConfig>

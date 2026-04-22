@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90219dad0a9bbca40aa2861d96bc3bcc, type: 3}
+  m_Name: MewtwoData
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonData
+  pokemonName: Mewtwo
+  originsInfo: "A Pok\xE9mon created by recombining Mew's genes. It's said to have
+    the most savage heart among Pok\xE9mon."
+  typesInfo: "Psychic type legendary Pok\xE9mon. Known for its incredible psychic
+    powers and high intelligence."
+  quizQuestions:
+  - question: What was Mewtwo originally created from?
+    options:
+    - Mew's DNA
+    - A fossil
+    - A magical stone
+    - A space meteor
+    correctAnswerIndex: 0
+  - question: What type(s) is Mewtwo?
+    options:
+    - Psychic only
+    - Psychic/Fighting
+    - Psychic/Dark
+    - Psychic/Poison
+    correctAnswerIndex: 0
+  - question: In which region was Mewtwo first discovered?
+    options:
+    - Kanto Region
+    - Johto Region
+    - Hoenn Region
+    - Sinnoh Region
+    correctAnswerIndex: 0
+  baseHP: 110
+  attackPower: 30
+  defense: 15
+  knockbackDistance: 0.3
+  knockbackDuration: 0.2
+  returnDuration: 0.2
+  move1: Psychic
+  move2: Shadow Ball
+  move3: Recover
+  move4: Hyper Beam
+  move1Damage: 25
+  move2Damage: 20
+  move3Damage: 0
+  move4Damage: 35
+  move1Type: Psychic
+  move2Type: Ghost
+  move3Type: Psychic
+  move4Type: Normal
+  speed: 80
+  pokemonType: Psychic
